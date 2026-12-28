@@ -1,0 +1,18 @@
+{
+  "shots": [
+    {
+      "id": 1,
+      "scene": "scenes/01.mp4",
+      "characters": [{"image": "characters/bear.png", "replaces": "the tall man with short black hair"}],
+      "text": "remove"
+    },
+    {
+      "id": 2,
+      "scene": "scenes/02.mp4",
+      "characters": [
+        {"image": "characters/bear.png", "replaces": "the tall man with short black hair"},
+        {"image": "characters/rabbit.png", "replaces": "the woman in the red coat"}
+      ]
+    }
+  ]
+}
